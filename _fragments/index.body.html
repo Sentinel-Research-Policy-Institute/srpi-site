@@ -1,0 +1,214 @@
+<style>
+.hero-cover{background:#13294b;padding:60px 30px;text-align:center;}
+.hero-inner{max-width:760px;margin:0 auto;}
+.hero-seal{width:72px;margin:0 auto 24px;}
+.hero-eyebrow{color:#c9a84c;font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:16px;font-family:'Montserrat',sans-serif;}
+.hero-title{color:#fff;font-size:clamp(34px,4.5vw,58px);font-weight:800;line-height:1.1;letter-spacing:-0.03em;margin-bottom:20px;}
+.hero-sub{color:rgba(255,255,255,0.82);font-size:18px;font-weight:300;line-height:1.7;margin-bottom:36px;max-width:720px;margin-left:auto;margin-right:auto;}
+.hero-buttons{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:40px;}
+.hero-motto{color:rgba(255,255,255,0.32);font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;font-family:'Montserrat',sans-serif;}
+
+.srpi-cred-bar{background:#f0f2f5;padding:40px 32px;border-bottom:1px solid #dde2ea;}
+.srpi-cred-bar__inner{display:grid;grid-template-columns:repeat(4,1fr);max-width:1100px;margin:0 auto;}
+.srpi-cred-item{text-align:center;padding:20px 24px;border-right:1px solid #d0d6e0;}
+.srpi-cred-item:last-child{border-right:none;}
+.srpi-cred-item__label{font-family:'Montserrat',sans-serif;font-size:15px;font-weight:800;color:#13294b;margin-bottom:6px;}
+.srpi-cred-item__desc{font-size:13px;color:#666;margin:0;}
+@media (max-width:700px){.srpi-cred-bar__inner{grid-template-columns:1fr 1fr;}.srpi-cred-item{border-right:none;border-bottom:1px solid #d0d6e0;}}
+
+.srpi-pillars{background:#fff;padding:88px 32px;}
+.srpi-pillars__header{text-align:center;max-width:640px;margin:0 auto 56px;}
+.srpi-pillars__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:1100px;margin:0 auto;}
+.srpi-pillar{border-top:3px solid #13294b;padding:36px 32px 32px;background:#f8f9fb;transition:box-shadow .2s,transform .2s;}
+.srpi-pillar:hover{box-shadow:0 8px 32px rgba(19,41,75,.10);transform:translateY(-3px);}
+.srpi-pillar:nth-child(2){border-top-color:#1d5ba6;}
+.srpi-pillar:nth-child(3){border-top-color:#c9a84c;}
+.srpi-pillar__heading{font-family:'Montserrat',sans-serif;font-size:17px;font-weight:800;color:#13294b;margin-bottom:12px;}
+.srpi-pillar__body{font-size:15px;color:#555;line-height:1.65;margin-bottom:24px;}
+.srpi-pillar__links{display:flex;flex-direction:column;gap:6px;}
+.srpi-pillar__link{font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#1d5ba6;text-decoration:none;}
+.srpi-pillar__link:hover{color:#13294b;text-decoration:underline;}
+@media (max-width:800px){.srpi-pillars__grid{grid-template-columns:1fr;}}
+
+.srpi-featured{background:#16467e;padding:60px 30px;}
+.srpi-featured__header{text-align:center;max-width:640px;margin:0 auto 48px;}
+.srpi-static-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1100px;margin:0 auto;}
+.srpi-static-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:28px 24px;transition:background .2s,transform .2s;}
+.srpi-static-card:hover{background:rgba(255,255,255,.12);transform:translateY(-3px);}
+.srpi-static-card__tag{font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#c9a84c;margin-bottom:10px;}
+.srpi-static-card__title{font-family:'Montserrat',sans-serif;font-size:16px;font-weight:700;color:#fff;line-height:1.35;margin-bottom:12px;}
+.srpi-static-card__body{font-size:14px;color:rgba(255,255,255,.65);line-height:1.6;margin-bottom:20px;}
+.srpi-static-card__link{font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#c9a84c;text-decoration:none;}
+@media (max-width:800px){.srpi-static-cards{grid-template-columns:1fr;}}
+
+.srpi-pathways{background:#f0f2f5;padding:88px 32px;}
+.srpi-pathways__header{text-align:center;max-width:600px;margin:0 auto 52px;}
+.srpi-pathways__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1100px;margin:0 auto;}
+.srpi-pathway{background:#fff;padding:40px 32px;box-shadow:0 2px 16px rgba(19,41,75,.07);display:flex;flex-direction:column;border-top:3px solid transparent;transition:box-shadow .2s,transform .2s;}
+.srpi-pathway:hover{box-shadow:0 8px 32px rgba(19,41,75,.13);transform:translateY(-3px);}
+.srpi-pathway--researchers{border-top-color:#13294b;}
+.srpi-pathway--students{border-top-color:#1d5ba6;}
+.srpi-pathway--supporters{border-top-color:#c9a84c;}
+.srpi-pathway__audience{font-family:'Montserrat',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:#8d99ae;margin-bottom:14px;}
+.srpi-pathway__heading{font-family:'Montserrat',sans-serif;font-size:20px;font-weight:800;color:#13294b;margin-bottom:14px;line-height:1.2;}
+.srpi-pathway__body{font-size:15px;color:#555;line-height:1.65;flex:1;margin-bottom:28px;}
+.srpi-pathway__btn{display:block;text-align:center;font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:13px 24px;border-radius:3px;text-decoration:none;background:#13294b;color:#fff;}
+.srpi-pathway--students .srpi-pathway__btn{background:#1d5ba6;}
+.srpi-pathway--supporters .srpi-pathway__btn{background:#c9a84c;color:#13294b;}
+@media (max-width:800px){.srpi-pathways__grid{grid-template-columns:1fr;}}
+
+.srpi-partners{background:#fff;padding:72px 32px;text-align:center;}
+.srpi-partners-logos{display:flex;justify-content:center;gap:48px;flex-wrap:wrap;margin-top:32px;align-items:center;}
+.srpi-partners-logos figure{margin:0;text-align:center;}
+.srpi-partners-logos img{max-width:140px;max-height:70px;object-fit:contain;margin:0 auto;}
+.srpi-partners-logos figcaption{font-size:12px;color:#8d99ae;margin-top:8px;}
+
+.srpi-mission-close{background:#13294b;padding:60px 30px;text-align:center;}
+.srpi-mission-close img{width:56px;margin:0 auto 20px;opacity:.55;}
+.srpi-mission-close h2{color:rgba(255,255,255,.88);font-size:clamp(20px,2.5vw,30px);font-weight:300;font-style:italic;line-height:1.5;margin-bottom:20px;}
+.srpi-mission-close p{color:rgba(255,255,255,.40);font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;font-family:'Montserrat',sans-serif;}
+</style>
+
+<section class="hero-cover">
+  <div class="hero-inner">
+    <img class="hero-seal" src="https://sentinelresearch.org/wp-content/uploads/2025/03/IMG_0080-768x1024.jpeg" alt="SRPI Seal">
+    <p class="hero-eyebrow">Independent &middot; Nonpartisan &middot; Open-Source</p>
+    <h1 class="hero-title">The Nation's Nonprofit Institute<br>for Counterintelligence Research</h1>
+    <p class="hero-sub">The Sentinel Research &amp; Policy Institute advances U.S. national security through rigorous, nonpartisan research, public education, and innovative solutions to modern counterintelligence challenges &mdash; developed entirely outside of government.</p>
+    <div class="hero-buttons">
+      <a href="research.html" class="btn-gold">Explore Our Research</a>
+      <a href="about.html" class="btn-outline">About SRPI</a>
+    </div>
+    <p class="hero-motto">To study threats with rigor &nbsp;&middot;&nbsp; To confront them with wisdom &nbsp;&middot;&nbsp; To defend the idea of America</p>
+  </div>
+</section>
+
+<section class="srpi-cred-bar">
+  <div class="srpi-cred-bar__inner">
+    <div class="srpi-cred-item"><p class="srpi-cred-item__label">501(c)(3) Nonprofit</p><p class="srpi-cred-item__desc">Independent, nonpartisan, Delaware-incorporated</p></div>
+    <div class="srpi-cred-item"><p class="srpi-cred-item__label">Peer-Reviewed Research</p><p class="srpi-cred-item__desc">Open-access journal, review, and podcast</p></div>
+    <div class="srpi-cred-item"><p class="srpi-cred-item__label">3 Publication Platforms</p><p class="srpi-cred-item__desc">Sentinel Journal &middot; Sentinel Review &middot; Common Ground</p></div>
+    <div class="srpi-cred-item"><p class="srpi-cred-item__label">Founded at IWP</p><p class="srpi-cred-item__desc">Born from the Sentinel Research Society, Est. 2024</p></div>
+  </div>
+</section>
+
+<section class="srpi-pillars">
+  <div class="srpi-pillars__header">
+    <p class="srpi-eyebrow" style="text-align:center;">What We Do</p>
+    <h2 class="srpi-section-title" style="text-align:center;">Research. Publish. Educate.</h2>
+    <div class="srpi-rule"></div>
+  </div>
+  <div class="srpi-pillars__grid">
+    <div class="srpi-pillar">
+      <h3 class="srpi-pillar__heading">Original Research</h3>
+      <p class="srpi-pillar__body">SRPI conducts open-source, nonpartisan research on counterintelligence, foreign influence operations, and strategic competition. All findings are derived exclusively from publicly available materials.</p>
+      <div class="srpi-pillar__links">
+        <a href="research.html" class="srpi-pillar__link">View Research Projects &rarr;</a>
+        <a href="research.html#perceptions-of-ci" class="srpi-pillar__link">Perceptions of CI Study &rarr;</a>
+      </div>
+    </div>
+    <div class="srpi-pillar">
+      <h3 class="srpi-pillar__heading">Publications &amp; Analysis</h3>
+      <p class="srpi-pillar__body">The Sentinel Journal publishes peer-reviewed scholarship. The Sentinel Review offers policy-oriented analysis. The Common Ground podcast brings practitioners directly into the conversation.</p>
+      <div class="srpi-pillar__links">
+        <a href="sentinel-journal.html" class="srpi-pillar__link">Sentinel Journal &rarr;</a>
+        <a href="sentinel-review.html" class="srpi-pillar__link">Sentinel Review &rarr;</a>
+        <a href="common-ground-podcast.html" class="srpi-pillar__link">Common Ground Podcast &rarr;</a>
+      </div>
+    </div>
+    <div class="srpi-pillar">
+      <h3 class="srpi-pillar__heading">Academic Programs</h3>
+      <p class="srpi-pillar__body">SRPI develops the next generation of national security professionals through its university Chapter Program, Ambassador Program, and AI-assisted research and education tools.</p>
+      <div class="srpi-pillar__links">
+        <a href="chapters.html" class="srpi-pillar__link">Chapter Program &rarr;</a>
+        <a href="sentinel-policy-assistant.html" class="srpi-pillar__link">Sentinel Policy Assistant &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="srpi-featured">
+  <div class="srpi-featured__header">
+    <p class="srpi-eyebrow" style="text-align:center;color:#c9a84c;">From the Institute</p>
+    <h2 class="srpi-section-title" style="text-align:center;color:#fff;">Latest from SRPI</h2>
+    <p style="text-align:center;color:rgba(255,255,255,.60);font-size:15px;margin-top:8px;">Recent research, analysis, and publications from our contributors.</p>
+  </div>
+  <div class="srpi-static-cards">
+    <div class="srpi-static-card">
+      <p class="srpi-static-card__tag">Sentinel Journal</p>
+      <p class="srpi-static-card__title">Peer-Reviewed Research on Counterintelligence</p>
+      <p class="srpi-static-card__body">SRPI's peer-reviewed journal publishes original scholarship on national security, counterintelligence, and strategic competition.</p>
+      <a href="sentinel-journal.html" class="srpi-static-card__link">Explore the Journal &rarr;</a>
+    </div>
+    <div class="srpi-static-card">
+      <p class="srpi-static-card__tag">Sentinel Review</p>
+      <p class="srpi-static-card__title">Policy Analysis and Strategic Commentary</p>
+      <p class="srpi-static-card__body">Accessible, evidence-based analysis of national security developments &mdash; written for policy professionals and informed citizens.</p>
+      <a href="sentinel-review.html" class="srpi-static-card__link">Read the Review &rarr;</a>
+    </div>
+    <div class="srpi-static-card">
+      <p class="srpi-static-card__tag">Common Ground</p>
+      <p class="srpi-static-card__title">Conversations with National Security Practitioners</p>
+      <p class="srpi-static-card__body">The Common Ground podcast brings practitioners, scholars, and policymakers into conversation on the most pressing security challenges.</p>
+      <a href="common-ground-podcast.html" class="srpi-static-card__link">Listen Now &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="srpi-pathways">
+  <div class="srpi-pathways__header">
+    <p class="srpi-eyebrow" style="text-align:center;">Get Involved</p>
+    <h2 class="srpi-section-title" style="text-align:center;">Where Do You Fit In?</h2>
+    <div class="srpi-rule"></div>
+  </div>
+  <div class="srpi-pathways__grid">
+    <div class="srpi-pathway srpi-pathway--researchers">
+      <p class="srpi-pathway__audience">For Researchers &amp; Policy Professionals</p>
+      <h3 class="srpi-pathway__heading">Contribute to the Field</h3>
+      <p class="srpi-pathway__body">Submit original research to the Sentinel Journal or Sentinel Review. SRPI publishes open-access scholarship on national security, counterintelligence, and strategic competition &mdash; available to policymakers and practitioners worldwide.</p>
+      <a href="article-submission.html" class="srpi-pathway__btn">Submission Guidelines</a>
+    </div>
+    <div class="srpi-pathway srpi-pathway--students">
+      <p class="srpi-pathway__audience">For Students</p>
+      <h3 class="srpi-pathway__heading">Build a Chapter at Your University</h3>
+      <p class="srpi-pathway__body">The Sentinel Research Society chapter program connects students to SRPI's research network, publication pathways, mentorship from national security professionals, and a direct pipeline to SRPI internships and the Ambassador Program.</p>
+      <a href="chapters.html" class="srpi-pathway__btn">Start a Chapter</a>
+    </div>
+    <div class="srpi-pathway srpi-pathway--supporters">
+      <p class="srpi-pathway__audience">For Supporters</p>
+      <h3 class="srpi-pathway__heading">Support Independent Research</h3>
+      <p class="srpi-pathway__body">SRPI operates entirely through contributions from individuals who believe in independent, nonpartisan national security research. Your support funds open-access scholarship that serves the public interest &mdash; with no government funding.</p>
+      <a href="https://givebutter.com/sentinel-research-and-policy-institute" class="srpi-pathway__btn">Donate to SRPI</a>
+    </div>
+  </div>
+</section>
+
+<section class="srpi-partners">
+  <p class="srpi-eyebrow" style="text-align:center;color:#1d5ba6;">Collaboration</p>
+  <h2 class="srpi-section-title" style="text-align:center;">Partners &amp; Affiliated Organizations</h2>
+  <p style="color:#666;font-size:15px;margin-top:10px;">SRPI collaborates with the following organizations in support of its research and advisory mission.</p>
+  <div class="srpi-partners-logos">
+    <figure><a href="https://ixnsolutions.com"><img src="https://sentinelresearch.org/wp-content/uploads/2025/04/IMG_5105.png" alt="IXN Solutions"></a><figcaption>IXN Solutions</figcaption></figure>
+    <figure><a href="https://www.linkedin.com/company/isar-intelligence-llc/"><img src="https://sentinelresearch.org/wp-content/uploads/2026/04/IMG_6160.jpeg" alt="Isar Intelligence LLC"></a><figcaption>Isar Intelligence LLC</figcaption></figure>
+    <figure><a href="https://matador-strategies.org"><img src="https://sentinelresearch.org/wp-content/uploads/2026/04/IMG_5714-1024x683.png" alt="Matador Strategies LLC"></a><figcaption>Matador Strategies LLC</figcaption></figure>
+  </div>
+</section>
+
+<section class="srpi-mission-close">
+  <img src="https://sentinelresearch.org/wp-content/uploads/2025/11/Sentinel-Research-Wordmark-1024x183.png" alt="Sentinel Research & Policy Institute">
+  <h2>&ldquo;To study threats with rigor.<br>To confront them with wisdom.<br>To defend the idea of America.&rdquo;</h2>
+  <p>Sentinel Research &amp; Policy Institute &nbsp;&middot;&nbsp; Est. 2024 &nbsp;&middot;&nbsp; 501(c)(3) Nonprofit</p>
+</section>
+
+<section class="srpi-coi">
+  <div class="srpi-coi__inner">
+    <details>
+      <summary>Conflict of Interest Disclosure</summary>
+      <div class="srpi-coi__text">
+        <p>The Sentinel Research &amp; Policy Institute (SRPI) is an independent academic research organization dedicated to the study of national security, intelligence, and counterintelligence threats. Several academic researchers and members of the Board of Directors are federal employees, including those serving in various agencies within the Department of Defense and the U.S. intelligence community.</p>
+        <p>All research, publications, and products of SRPI represent the academic opinions of the contributing researchers and the Board of Directors. They are not intended to reflect the views, policies, or positions of the U.S. government, the Department of Defense, the intelligence community, or any other federal agency. No SRPI products should be interpreted as the professional opinions or official positions of any government agency.</p>
+        <p>SRPI is committed to maintaining academic integrity and ensuring that all research is conducted using publicly available sources. No government, sensitive, or classified information is used in the development of SRPI products. All findings, analyses, and recommendations are derived exclusively from open-source materials to uphold transparency and avoid conflicts of interest.</p>
+      </div>
+    </details>
+  </div>
+</section>

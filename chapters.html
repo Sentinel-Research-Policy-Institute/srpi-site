@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter Program | Sentinel Research & Policy Institute</title>
+<meta name="description" content="Build the next Sentinel Research Society chapter.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="srpi-header">
+  <div class="srpi-header-inner">
+    <a href="index.html" class="srpi-header-brand">
+      <img src="https://sentinelresearch.org/wp-content/uploads/2025/11/cropped-Sentinel-Research_No-Background.png" alt="SRPI Seal">
+      <span>Sentinel Research &amp; Policy Institute</span>
+    </a>
+    <ul class="srpi-nav">
+      <li class="srpi-nav-item"><a href="research.html">Research</a><ul class="srpi-submenu"><li><a href="research.html">Research Projects</a></li><li><a href="research.html#perceptions-of-ci">Perceptions of CI</a></li><li><a href="policy-strategic-recommendations.html">Policy & Strategic Recommendations</a></li><li><a href="external-contributions.html">External Contributions</a></li></ul></li><li class="srpi-nav-item"><a href="sentinel-journal.html">Publications</a><ul class="srpi-submenu"><li><a href="sentinel-journal.html">Sentinel Journal</a></li><li><a href="sentinel-review.html">Sentinel Review</a></li><li><a href="common-ground-podcast.html">Common Ground Podcast</a></li></ul></li><li class="srpi-nav-item current"><a href="chapters.html">Academia</a><ul class="srpi-submenu"><li><a href="chapters.html">Chapter Program</a></li><li><a href="ambassador-program.html">Ambassador Program</a></li><li><a href="sentinel-policy-assistant.html">Sentinel Research Assistant</a></li></ul></li><li class="srpi-nav-item"><a href="#">More</a><ul class="srpi-submenu"><li><a href="about.html">About SRPI</a></li><li><a href="team.html">The Sentinel Team</a></li><li><a href="faq.html">FAQ</a></li><li><a href="volunteers.html">Volunteers</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="https://givebutter.com/sentinel-research-and-policy-institute">Donate</a></li></ul></li>
+    </ul>
+    <div class="srpi-header-actions">
+      <a href="https://givebutter.com/sentinel-research-and-policy-institute" class="srpi-donate-pill">Donate</a>
+      <div class="srpi-social-icons">
+        <a href="https://bsky.app/profile/sentinelresearch.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">BSky</a>
+        <a href="https://www.linkedin.com/company/sentinelresearchsociety/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+      </div>
+    </div>
+    <button class="srpi-mobile-toggle" aria-label="Open menu">&#9776;</button>
+  </div>
+  <button class="srpi-mobile-close" aria-label="Close menu">&times; Close</button>
+</header>
+<style>
+.pg-hero{background:#13294b;padding:64px 30px;text-align:center;}
+.pg-hero .srpi-eyebrow{text-align:center;color:#c9a84c;}
+.pg-hero h1{color:#fff;font-size:clamp(34px,4.5vw,58px);font-weight:800;line-height:1.1;letter-spacing:-0.03em;margin-bottom:20px;}
+.pg-hero p.sub{color:rgba(255,255,255,.82);font-size:18px;font-weight:300;line-height:1.7;max-width:720px;margin:0 auto 36px;}
+
+.center-copy{max-width:720px;margin:0 auto;padding:60px 32px;text-align:center;}
+.center-copy p{color:#444;font-size:17px;line-height:1.75;margin-bottom:16px;}
+.callout{max-width:680px;margin:24px auto 0;padding:20px 28px;border-left:3px solid #c9a84c;background:#f0f2f5;font-size:15px;color:#666;font-style:italic;text-align:left;}
+
+.do-section{background:#13294b;padding:88px 32px;}
+.do-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;max-width:1100px;margin:0 auto;}
+.do-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);padding:40px 30px;}
+.do-card h3{font-family:'Montserrat',sans-serif;font-size:17px;font-weight:700;color:#fff;margin-bottom:12px;}
+.do-card p{font-size:15px;color:rgba(255,255,255,.68);line-height:1.65;margin:0;}
+@media (max-width:800px){.do-grid{grid-template-columns:1fr;}}
+
+.benreq{background:#f0f2f5;padding:88px 32px;}
+.benreq-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1100px;margin:0 auto;}
+.benreq-panel{background:#fff;padding:36px 32px;box-shadow:0 2px 16px rgba(19,41,75,.07);border-top:3px solid #13294b;}
+.benreq-panel.right{border-top-color:#c9a84c;}
+.benreq-panel p.head{font-family:'Montserrat',sans-serif;font-size:13px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#13294b;margin-bottom:20px;}
+.check-list{list-style:none;padding:0;margin:0;}
+.check-list li{font-size:15px;color:#444;padding:9px 0 9px 26px;border-bottom:1px solid rgba(0,0,0,.06);position:relative;line-height:1.5;}
+.check-list li:last-child{border-bottom:none;}
+.check-list li::before{content:'\2713';position:absolute;left:0;color:#1d5ba6;font-weight:700;}
+.benreq-panel.right .check-list li::before{content:'\2192';color:#c9a84c;}
+@media (max-width:800px){.benreq-grid{grid-template-columns:1fr;}}
+
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1100px;margin:0 auto;padding:0 32px 60px;}
+.step{text-align:center;}
+.step-num{width:60px;height:60px;border-radius:50%;background:#13294b;color:#fff;font-family:'Montserrat',sans-serif;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;}
+.step p.lbl{font-family:'Montserrat',sans-serif;font-size:14px;font-weight:700;color:#13294b;margin-bottom:8px;}
+.step p.desc{font-size:14px;color:#666;line-height:1.6;}
+@media (max-width:700px){.steps-grid{grid-template-columns:1fr 1fr;}}
+
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1100px;margin:0 auto;}
+.res-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:28px;}
+.res-card p.title{font-family:'Montserrat',sans-serif;font-size:15px;font-weight:700;color:#fff;margin-bottom:8px;}
+.res-card p.desc{font-size:14px;color:rgba(255,255,255,.65);margin-bottom:18px;line-height:1.6;}
+@media (max-width:800px){.res-grid{grid-template-columns:1fr;}}
+</style>
+
+<section class="pg-hero">
+  <p class="srpi-eyebrow">Chapter Program</p>
+  <h1>Build the Next<br><span style="color:#c9a84c;">Sentinel Research Society</span></h1>
+  <p class="sub">SRPI-affiliated chapters bring the Institute's mission to campuses across the country &mdash; connecting students to national security research, professional networks, and the next generation of counterintelligence scholarship.</p>
+  <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;">
+    <a href="#chapter-application" class="btn-gold">Apply to Start a Chapter</a>
+    <a href="#resources" class="btn-outline">Download Resources</a>
+  </div>
+</section>
+
+<div class="center-copy">
+  <p class="srpi-eyebrow" style="text-align:center;color:#1d5ba6;">About the Program</p>
+  <h2 class="srpi-section-title" style="text-align:center;">What Is an SRPI Chapter?</h2>
+  <div class="srpi-rule" style="margin-bottom:32px;"></div>
+  <p>SRPI chapters &mdash; operating under the name <strong>Sentinel Research Society</strong> &mdash; are student-led academic organizations at universities that share SRPI's commitment to national security scholarship, counterintelligence education, and the defense of democratic institutions.</p>
+  <p>Chapters are not intelligence organizations. They are rigorous academic communities. Members conduct open-source research, contribute to SRPI publications, engage with national security practitioners, and develop the analytical skills that careers in this field demand.</p>
+  <div class="callout">The Sentinel Research Society was founded as a student organization at the <strong style="color:#13294b;">Institute of World Politics (IWP)</strong> in Washington, D.C. &mdash; the institution where SRPI itself was born. The IWP chapter is the first formally affiliated chapter in the SRPI network. We are actively building that network at universities across the country.</div>
+</div>
+
+<section class="do-section">
+  <p class="srpi-eyebrow" style="text-align:center;color:#c9a84c;">The Chapter Experience</p>
+  <h2 class="srpi-section-title" style="text-align:center;color:#fff;">What Chapters Do</h2>
+  <div class="srpi-rule" style="margin-bottom:44px;"></div>
+  <div class="do-grid">
+    <div class="do-card"><h3>Research and Publish</h3><p>Chapter members conduct original open-source research and contribute to the <em>Sentinel Journal</em> and <em>Sentinel Review</em>.</p></div>
+    <div class="do-card"><h3>Engage and Connect</h3><p>Chapters host speaker events, workshops, and study sessions &mdash; building direct connections between students and national security professionals.</p></div>
+    <div class="do-card"><h3>Advance Your Career</h3><p>Chapter membership creates a pathway to SRPI internships, the Ambassador Program, and a professional network at the forefront of U.S. national security.</p></div>
+  </div>
+</section>
+
+<section class="benreq">
+  <p class="srpi-eyebrow" style="text-align:center;">Membership</p>
+  <h2 class="srpi-section-title" style="text-align:center;">What You Get. What's Expected.</h2>
+  <div class="srpi-rule" style="margin-bottom:44px;"></div>
+  <div class="benreq-grid">
+    <div class="benreq-panel"><p class="head">What Your Chapter Gets</p><ul class="check-list">
+      <li>Publication access &mdash; pathways to the <em>Sentinel Journal</em> and <em>Sentinel Review</em></li>
+      <li>SRPI branding kit &mdash; official chapter name, seal, and letterhead templates</li>
+      <li>Research network &mdash; connections to SRPI's practitioner and academic contributors</li>
+      <li>Event invitations &mdash; SRPI symposia, conferences, and professional development</li>
+      <li>Mentorship &mdash; direct engagement with SRPI leadership and subject matter experts</li>
+      <li>Career pipeline &mdash; priority pathways to SRPI internships and the Ambassador Program</li>
+      <li>Recognition &mdash; annual Chapter Excellence Award and spotlights on SRPI platforms</li>
+    </ul></div>
+    <div class="benreq-panel right"><p class="head">What's Expected</p><ul class="check-list">
+      <li>3 founding officers &mdash; Chapter President, VP, and optional third officer</li>
+      <li>Faculty or Staff Advisor confirmed within 90 days of charter</li>
+      <li>4 chapter meetings per academic year (2 per semester)</li>
+      <li>2 educational or research activities per year</li>
+      <li>1 research contribution to SRPI publications per year</li>
+      <li>Semester Activity and Financial Reports submitted to SRPI HQ</li>
+      <li>Annual dues: $150-$500 based on chapter type (50% first-year reduction available)</li>
+      <li>All activities nonpartisan and open-source only</li>
+    </ul></div>
+  </div>
+</section>
+
+<section style="background:#fff;padding:88px 32px;">
+  <p class="srpi-eyebrow" style="text-align:center;">The Process</p>
+  <h2 class="srpi-section-title" style="text-align:center;">How to Start a Chapter</h2>
+  <div class="srpi-rule" style="margin-bottom:60px;"></div>
+</section>
+<div class="steps-grid">
+  <div class="step"><div class="step-num">1</div><p class="lbl">Recruit Your Team</p><p class="desc">Identify at least two other founding officers &mdash; a Chapter President and a Vice President.</p></div>
+  <div class="step"><div class="step-num">2</div><p class="lbl">Find a Faculty Advisor</p><p class="desc">Identify a faculty or staff member willing to serve as advisor, required within 90 days of charter.</p></div>
+  <div class="step"><div class="step-num">3</div><p class="lbl">Submit Your Application</p><p class="desc">Complete the Chapter Establishment Request Form below. Reviewed within 14 business days.</p></div>
+  <div class="step"><div class="step-num">4</div><p class="lbl">Receive Your Charter</p><p class="desc">Approved chapters receive an official SRPI Charter Letter, Branding Kit, and Onboarding Packet.</p></div>
+</div>
+
+<section id="resources" class="do-section" style="background:#16467e;">
+  <p class="srpi-eyebrow" style="text-align:center;color:#c9a84c;">Before You Apply</p>
+  <h2 class="srpi-section-title" style="text-align:center;color:#fff;">Chapter Resources</h2>
+  <div class="srpi-rule" style="margin-bottom:44px;"></div>
+  <div class="res-grid">
+    <div class="res-card"><p class="title">Faculty Advisor Briefing</p><p class="desc">Share this with prospective faculty advisors. Explains the role and time commitment.</p><a href="mailto:directors@sentinelresearch.org?subject=Faculty%20Advisor%20Briefing%20Request" class="btn-outline" style="font-size:11px;padding:10px 22px;">Request Copy</a></div>
+    <div class="res-card"><p class="title">Chapter One-Pager</p><p class="desc">A single-page overview of chapter expectations and benefits for recruiting or presenting to an advisor.</p><a href="mailto:directors@sentinelresearch.org?subject=Chapter%20One-Pager%20Request" class="btn-outline" style="font-size:11px;padding:10px 22px;">Request Copy</a></div>
+    <div class="res-card"><p class="title">Research Submission Guidelines</p><p class="desc">How to submit to the Sentinel Journal and Sentinel Review &mdash; citation standards, word counts, and process.</p><a href="article-submission.html" class="btn-outline" style="font-size:11px;padding:10px 22px;">View Guidelines</a></div>
+  </div>
+</section>
+
+<div class="two-col" style="max-width:1100px;margin:0 auto;padding:60px 32px;display:flex;gap:60px;flex-wrap:wrap;">
+  <div style="flex:1;min-width:280px;">
+    <p class="srpi-eyebrow" style="color:#1d5ba6;">Where It Began</p>
+    <h2 class="srpi-section-title">The Founding Chapter</h2>
+    <div class="srpi-rule" style="margin:0 0 24px;"></div>
+    <p style="color:#444;font-size:16px;line-height:1.75;">The Sentinel Research Society was founded as a student organization at the <strong>Institute of World Politics (IWP)</strong> in Washington, D.C. SRPI grew directly out of that organization. The IWP chapter remains the founding and flagship chapter of the SRPI network.</p>
+    <div class="quote-block" style="padding:20px 24px;border-left:3px solid #c9a84c;background:#f0f2f5;font-style:italic;font-size:16px;color:#666;">"To study threats with rigor. To confront them with wisdom. To defend the idea of America."</div>
+  </div>
+</div>
+
+<section id="chapter-application" style="background:#f0f2f5;padding:60px 32px;text-align:center;">
+  <p class="srpi-eyebrow" style="text-align:center;color:#1d5ba6;">Apply Now</p>
+  <h2 class="srpi-section-title" style="text-align:center;">Apply to Start a Chapter</h2>
+  <div class="srpi-rule" style="margin-bottom:20px;"></div>
+  <p style="color:#666;font-size:16px;max-width:600px;margin:0 auto 8px;">Applications are reviewed by SRPI leadership within 14 business days.</p>
+  <p style="color:#666;font-size:16px;max-width:600px;margin:0 auto 44px;">Questions? Contact us at <a href="mailto:directors@sentinelresearch.org">directors@sentinelresearch.org</a></p>
+  <div style="background:#fff;box-shadow:0 4px 32px rgba(19,41,75,.13);padding:48px;max-width:900px;margin:0 auto;border-top:3px solid #13294b;">
+    <script type="text/javascript" src="https://form.jotform.com/jsform/261126518081048"></script>
+  </div>
+</section>
+
+<section class="pg-hero" style="padding:50px 30px;">
+  <h2 style="color:#fff;font-size:clamp(22px,2.5vw,34px);font-weight:800;margin-bottom:12px;">Questions About Starting a Chapter?</h2>
+  <p style="color:rgba(255,255,255,.65);font-size:16px;margin-bottom:20px;">Reach out to SRPI leadership directly. We review chapter inquiries personally.</p>
+  <p style="color:#c9a84c;font-size:20px;font-weight:700;"><a href="mailto:directors@sentinelresearch.org" style="color:#c9a84c;">directors@sentinelresearch.org</a></p>
+</section>
+<footer class="srpi-footer">
+  <div class="srpi-footer-rule-top"></div>
+  <div class="srpi-footer-main">
+    <img src="https://sentinelresearch.org/wp-content/uploads/2025/11/Sentinel-Research-Wordmark-1024x183.png" alt="Sentinel Research & Policy Institute">
+    <p class="srpi-footer-tagline">To study threats with rigor &middot; To confront them with wisdom &middot; To defend the idea of America</p>
+    <ul class="srpi-footer-nav">
+      <li><a href="research.html">Research</a></li>
+      <li><a href="sentinel-journal.html">Sentinel Journal</a></li>
+      <li><a href="sentinel-review.html">Sentinel Review</a></li>
+      <li><a href="common-ground-podcast.html">Common Ground</a></li>
+      <li><a href="chapters.html">Chapters</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://givebutter.com/sentinel-research-and-policy-institute">Donate</a></li>
+      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+    </ul>
+    <div class="srpi-footer-social">
+      <a href="https://www.linkedin.com/company/sentinelresearchsociety/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+      <a href="https://bsky.app/profile/sentinelresearch.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">Bluesky</a>
+    </div>
+  </div>
+  <div class="srpi-footer-rule"></div>
+  <div class="srpi-footer-legal">
+    <p>Sentinel Research &amp; Policy Institute is a nonprofit organization recognized as tax-exempt under Section 501(c)(3) of the Internal Revenue Code and classified as a public charity under Section 170(b)(1)(A)(vi). Contributions may be tax-deductible as permitted by law.</p>
+    <p class="copyright">&copy; Sentinel Research &amp; Policy Institute &middot; All rights reserved &middot; EIN: 41-2853508 &middot; Incorporated in Delaware</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

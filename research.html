@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research | Sentinel Research & Policy Institute</title>
+<meta name="description" content="Ongoing and planned Sentinel research projects.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="srpi-header">
+  <div class="srpi-header-inner">
+    <a href="index.html" class="srpi-header-brand">
+      <img src="https://sentinelresearch.org/wp-content/uploads/2025/11/cropped-Sentinel-Research_No-Background.png" alt="SRPI Seal">
+      <span>Sentinel Research &amp; Policy Institute</span>
+    </a>
+    <ul class="srpi-nav">
+      <li class="srpi-nav-item current"><a href="research.html">Research</a><ul class="srpi-submenu"><li><a href="research.html">Research Projects</a></li><li><a href="research.html#perceptions-of-ci">Perceptions of CI</a></li><li><a href="policy-strategic-recommendations.html">Policy & Strategic Recommendations</a></li><li><a href="external-contributions.html">External Contributions</a></li></ul></li><li class="srpi-nav-item"><a href="sentinel-journal.html">Publications</a><ul class="srpi-submenu"><li><a href="sentinel-journal.html">Sentinel Journal</a></li><li><a href="sentinel-review.html">Sentinel Review</a></li><li><a href="common-ground-podcast.html">Common Ground Podcast</a></li></ul></li><li class="srpi-nav-item"><a href="chapters.html">Academia</a><ul class="srpi-submenu"><li><a href="chapters.html">Chapter Program</a></li><li><a href="ambassador-program.html">Ambassador Program</a></li><li><a href="sentinel-policy-assistant.html">Sentinel Research Assistant</a></li></ul></li><li class="srpi-nav-item"><a href="#">More</a><ul class="srpi-submenu"><li><a href="about.html">About SRPI</a></li><li><a href="team.html">The Sentinel Team</a></li><li><a href="faq.html">FAQ</a></li><li><a href="volunteers.html">Volunteers</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="https://givebutter.com/sentinel-research-and-policy-institute">Donate</a></li></ul></li>
+    </ul>
+    <div class="srpi-header-actions">
+      <a href="https://givebutter.com/sentinel-research-and-policy-institute" class="srpi-donate-pill">Donate</a>
+      <div class="srpi-social-icons">
+        <a href="https://bsky.app/profile/sentinelresearch.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">BSky</a>
+        <a href="https://www.linkedin.com/company/sentinelresearchsociety/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+      </div>
+    </div>
+    <button class="srpi-mobile-toggle" aria-label="Open menu">&#9776;</button>
+  </div>
+  <button class="srpi-mobile-close" aria-label="Close menu">&times; Close</button>
+</header>
+<style>
+.pg-hero{background:#13294b;padding:56px 30px;text-align:center;}
+.pg-hero .srpi-eyebrow{text-align:center;color:#c9a84c;}
+.pg-hero h1{color:#fff;font-size:clamp(34px,4.5vw,58px);font-weight:800;line-height:1.1;letter-spacing:-0.03em;margin-bottom:20px;}
+.pg-hero p.sub{color:rgba(255,255,255,.82);font-size:18px;font-weight:300;line-height:1.7;max-width:700px;margin:0 auto 30px;}
+.stat-row{display:flex;justify-content:center;gap:36px;flex-wrap:wrap;}
+.stat-row div{text-align:center;}
+.stat-row .num{font-family:'Montserrat',sans-serif;font-size:22px;font-weight:800;color:#c9a84c;margin:0 0 4px;}
+.stat-row .lbl{font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,.45);margin:0;}
+
+.method-strip{background:#f0f2f5;border-bottom:1px solid #dde2ea;padding:28px 32px;}
+.method-strip__inner{max-width:1100px;margin:0 auto;display:flex;gap:32px;flex-wrap:wrap;justify-content:center;}
+.method-item{max-width:300px;}
+.method-item strong{display:block;font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#13294b;margin-bottom:2px;}
+.method-item{font-size:13px;color:#555;line-height:1.55;}
+
+.rc-section{background:#fff;padding:60px 32px;}
+.rc-card{max-width:1060px;margin:0 auto 36px;display:grid;grid-template-columns:280px 1fr;border:1px solid #dde2ea;box-shadow:0 2px 16px rgba(19,41,75,.07);overflow:hidden;}
+.rc-image{position:relative;min-height:220px;background:#13294b;}
+.rc-image img{width:100%;height:100%;object-fit:cover;display:block;}
+.rc-status{position:absolute;bottom:0;left:0;right:0;padding:10px 16px;font-family:'Montserrat',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#13294b;background:#c9a84c;}
+.rc-status.blue{background:#1d5ba6;color:#fff;}
+.rc-status.slate{background:#8d99ae;color:#fff;}
+.rc-status.review{background:#16467e;color:#fff;}
+.rc-body{padding:28px 32px;}
+.rc-eyebrow{font-family:'Montserrat',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#8d99ae;margin-bottom:10px;}
+.rc-title{font-family:'Montserrat',sans-serif;font-size:19px;font-weight:800;color:#13294b;line-height:1.25;margin-bottom:8px;}
+.rc-lead{font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;color:#1d5ba6;margin-bottom:14px;}
+.rc-desc{font-size:15px;color:#555;line-height:1.65;margin-bottom:18px;}
+.rc-tags{display:flex;gap:8px;flex-wrap:wrap;}
+.rc-tag{font-family:'Montserrat',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:5px 12px;background:#f0f2f5;color:#555;border-radius:2px;}
+@media (max-width:780px){.rc-card{grid-template-columns:1fr;}}
+
+.cta-section{background:#16467e;padding:64px 32px;}
+.cta-cols{display:flex;gap:56px;max-width:1100px;margin:0 auto;flex-wrap:wrap;}
+.cta-col{flex:1;min-width:280px;}
+.cta-col .srpi-eyebrow{color:#c9a84c;}
+.cta-col h3{color:#fff;font-size:clamp(22px,2.5vw,32px);font-weight:800;margin-bottom:14px;}
+.cta-col p{color:rgba(255,255,255,.75);font-size:16px;line-height:1.7;margin-bottom:24px;}
+
+.related-strip{background:#f0f2f5;padding:40px 32px;text-align:center;}
+.related-strip .links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px;}
+</style>
+
+<section class="pg-hero">
+  <p class="srpi-eyebrow">Applied Research</p>
+  <h1>Ongoing &amp; Planned<br><span style="color:#c9a84c;">Sentinel Research</span></h1>
+  <p class="sub">Research is foundational to our mission. SRPI conducts major projects each semester focused on complex counterintelligence challenges that cannot be easily solved through governmental means &mdash; using open-source methods and interdisciplinary teams.</p>
+  <div class="stat-row">
+    <div><p class="num">5</p><p class="lbl">Active &amp; Planned Studies</p></div>
+    <div><p class="num">100%</p><p class="lbl">Open-Source Methods</p></div>
+    <div><p class="num">3</p><p class="lbl">Publication Pathways</p></div>
+    <div><p class="num">Non-Funded</p><p class="lbl">Independent of Government</p></div>
+  </div>
+</section>
+
+<section class="method-strip">
+  <div class="method-strip__inner">
+    <div class="method-item"><strong>Open-Source Only</strong>All SRPI research relies exclusively on publicly available information. No classified, restricted, or sensitive material is used.</div>
+    <div class="method-item"><strong>Non-Governmental</strong>All projects are designed and executed independently of government agencies. Views expressed are academic opinions of contributing researchers.</div>
+    <div class="method-item"><strong>Publication-Oriented</strong>Every study targets a specific publication pathway: Sentinel Journal, Sentinel Review, or a policy brief for public distribution.</div>
+  </div>
+</section>
+
+<section class="rc-section">
+  <p class="srpi-eyebrow" style="text-align:center;color:#1d5ba6;">Research Portfolio</p>
+  <h2 class="srpi-section-title" style="text-align:center;">Current &amp; Planned Studies</h2>
+  <div class="srpi-rule" style="margin-bottom:44px;"></div>
+
+  <div class="rc-card">
+    <div class="rc-image"><img src="https://sentinelresearch.org/wp-content/uploads/2025/03/IMG_0074-scaled.jpeg" alt="PRC Threat to Academia research"><div class="rc-status">Active &mdash; Spring 2025</div></div>
+    <div class="rc-body">
+      <p class="rc-eyebrow">PRC Counterintelligence &middot; Academic Security</p>
+      <h3 class="rc-title">Addressing the PRC Intelligence Threat to Academia</h3>
+      <p class="rc-lead">Principal Investigator: Andrew Rolander &nbsp;&middot;&nbsp; GSRA: Lucy Mathews</p>
+      <p class="rc-desc">This six-month research initiative examines the growing threat posed by People's Republic of China intelligence services to U.S. academic institutions &mdash; through talent recruitment programs, institutional partnerships, and intellectual property theft. The project aims to frame the threat, identify solutions for raising awareness, and develop educational materials and pilot engagement strategies for academic institutions.</p>
+      <div class="rc-tags"><span class="rc-tag">Sentinel Journal</span><span class="rc-tag">Open-Source</span><span class="rc-tag">6 Months</span></div>
+    </div>
+  </div>
+
+  <div id="perceptions-of-ci" class="rc-card">
+    <div class="rc-image"><img src="https://sentinelresearch.org/wp-content/uploads/2025/04/IMG_5105.png" alt="Perceptions of Counterintelligence research"><div class="rc-status blue">Active &mdash; Summer 2025</div></div>
+    <div class="rc-body">
+      <p class="rc-eyebrow">CI Awareness &middot; Corporate &amp; Academic Sectors</p>
+      <h3 class="rc-title">Perceptions of Counterintelligence in Corporate and Academic Environments</h3>
+      <p class="rc-lead">In collaboration with IXN Solutions</p>
+      <p class="rc-desc">This collaborative study with <a href="https://ixnsolutions.com">IXN Solutions</a> explores how counterintelligence is perceived in civilian sectors &mdash; specifically corporate and academic institutions &mdash; in response to escalating whole-of-society intelligence threats. The team will produce a detailed report for IXN, academic analysis for the Sentinel Journal, and policy recommendations to improve CI literacy in vulnerable sectors.</p>
+      <div class="rc-tags"><span class="rc-tag">Sentinel Journal</span><span class="rc-tag">Policy Brief</span><span class="rc-tag">IXN Solutions</span><span class="rc-tag">Open-Source</span></div>
+    </div>
+  </div>
+
+  <div class="rc-card">
+    <div class="rc-image"><img src="https://sentinelresearch.org/wp-content/uploads/2025/03/IMG_0074-scaled.jpeg" alt="Targeting Minds OSINT database" style="opacity:.6;"><div class="rc-status slate">Active &mdash; Ongoing</div></div>
+    <div class="rc-body">
+      <p class="rc-eyebrow">PRC Influence Operations &middot; OSINT Database</p>
+      <h3 class="rc-title">Targeting Minds: A Public Database of Chinese Espionage and Influence Operations</h3>
+      <p class="rc-lead">Principal Investigator: Shane McNeil &nbsp;&middot;&nbsp; GSRA: Carla Renner</p>
+      <p class="rc-desc">This project builds a publicly accessible, open-source database of documented People's Republic of China espionage incidents, talent recruitment operations, and influence activities targeting U.S. institutions &mdash; with particular focus on academia, the defense industrial base, and technology sectors. Each entry is validated against a minimum two-source protocol using DOJ, FBI, CSIS, Hoover Institution, and congressional testimony records.</p>
+      <div class="rc-tags"><span class="rc-tag">Public Database</span><span class="rc-tag">Policy Brief</span><span class="rc-tag">OSINT</span><span class="rc-tag">Intern-Led</span></div>
+    </div>
+  </div>
+
+  <div class="rc-card">
+    <div class="rc-image"><img src="https://sentinelresearch.org/wp-content/uploads/2025/03/IMG_4962-1.jpeg" alt="CIFA SECURE Act research"><div class="rc-status review">Under Review &mdash; Proposed by Isar Intelligence</div></div>
+    <div class="rc-body">
+      <p class="rc-eyebrow">CI Reform &middot; Legislative Policy &middot; DoD History</p>
+      <h3 class="rc-title">Lessons from CIFA and the Path Forward: Evaluating the SECURE Act and Modern CI Reform</h3>
+      <p class="rc-lead">Proposed by Lee Dale, Isar Intelligence &nbsp;&middot;&nbsp; Research Lead: Open &mdash; <a href="https://form.jotform.com/260873870533059">Apply Here</a></p>
+      <p class="rc-desc">This non-funded, open-source study examines the Department of Defense's historical experiment with the Counterintelligence Field Activity (CIFA) &mdash; its original mission, authorities, and structure; the oversight, legal, and organizational challenges it encountered; and the factors that led to its dissolution, compared against the objectives of the SECURE Act and related ODNI reform efforts.</p>
+      <div class="rc-tags"><span class="rc-tag">Sentinel Journal</span><span class="rc-tag">Policy Brief</span><span class="rc-tag">Isar Intelligence</span><span class="rc-tag">Recruiting Lead</span></div>
+    </div>
+  </div>
+
+  <div class="rc-card">
+    <div class="rc-image"><img src="https://sentinelresearch.org/wp-content/uploads/2025/03/IMG_4962-1.jpeg" alt="American Values and Unity research"><div class="rc-status slate">Future Study &mdash; Team TBD</div></div>
+    <div class="rc-body">
+      <p class="rc-eyebrow">Information Defense &middot; Civic Identity &middot; Influence Operations</p>
+      <h3 class="rc-title">Perceptions of American Values and Unity in an Era of Polarization</h3>
+      <p class="rc-lead">Research Lead: Open &mdash; <a href="https://form.jotform.com/260873870533059">Apply Here</a></p>
+      <p class="rc-desc">This study explores American perceptions of national values, moral distinctiveness, and political unity during a period of heightened domestic polarization and coordinated foreign information operations, using surveys, focus groups, content analysis, and an experimental component exposing participants to foreign disinformation narratives.</p>
+      <div class="rc-tags"><span class="rc-tag">Sentinel Journal</span><span class="rc-tag">Policy Brief</span><span class="rc-tag">Survey Research</span><span class="rc-tag">Recruiting Lead</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="cta-cols">
+    <div class="cta-col">
+      <p class="srpi-eyebrow">Open Positions</p>
+      <h3>Lead a Research Project</h3>
+      <p>Two studies are currently recruiting research leads: <strong style="color:#fff;">Lessons from CIFA and the SECURE Act</strong> and <strong style="color:#fff;">Perceptions of American Values and Unity</strong>. Qualified doctoral candidates and advanced researchers are encouraged to apply. All research is non-funded and conducted using open-source methods.</p>
+      <a href="https://form.jotform.com/260873870533059" target="_blank" rel="noopener noreferrer" class="btn-gold">Apply as Research Lead &rarr;</a>
+    </div>
+    <div class="cta-col">
+      <p class="srpi-eyebrow">Submit a Research Topic</p>
+      <h3>Propose a Study</h3>
+      <p>Practitioners, scholars, and partner organizations are welcome to submit research topic proposals for SRPI consideration. Proposals should identify a specific national security or counterintelligence challenge that benefits from a non-governmental, open-source analytical approach.</p>
+      <a href="contact.html" class="btn-outline">Contact SRPI &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="related-strip">
+  <p class="srpi-eyebrow" style="text-align:center;color:#8d99ae;">Explore SRPI's Work</p>
+  <div class="links">
+    <a href="sentinel-journal.html" class="btn-navy">Sentinel Journal</a>
+    <a href="policy-strategic-recommendations.html" class="btn-navy">Policy &amp; Strategic Recommendations</a>
+    <a href="external-contributions.html" class="btn-navy">External Contributions</a>
+    <a href="article-submission.html" class="btn-navy">Submit Research</a>
+  </div>
+</section>
+<footer class="srpi-footer">
+  <div class="srpi-footer-rule-top"></div>
+  <div class="srpi-footer-main">
+    <img src="https://sentinelresearch.org/wp-content/uploads/2025/11/Sentinel-Research-Wordmark-1024x183.png" alt="Sentinel Research & Policy Institute">
+    <p class="srpi-footer-tagline">To study threats with rigor &middot; To confront them with wisdom &middot; To defend the idea of America</p>
+    <ul class="srpi-footer-nav">
+      <li><a href="research.html">Research</a></li>
+      <li><a href="sentinel-journal.html">Sentinel Journal</a></li>
+      <li><a href="sentinel-review.html">Sentinel Review</a></li>
+      <li><a href="common-ground-podcast.html">Common Ground</a></li>
+      <li><a href="chapters.html">Chapters</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://givebutter.com/sentinel-research-and-policy-institute">Donate</a></li>
+      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+    </ul>
+    <div class="srpi-footer-social">
+      <a href="https://www.linkedin.com/company/sentinelresearchsociety/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+      <a href="https://bsky.app/profile/sentinelresearch.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">Bluesky</a>
+    </div>
+  </div>
+  <div class="srpi-footer-rule"></div>
+  <div class="srpi-footer-legal">
+    <p>Sentinel Research &amp; Policy Institute is a nonprofit organization recognized as tax-exempt under Section 501(c)(3) of the Internal Revenue Code and classified as a public charity under Section 170(b)(1)(A)(vi). Contributions may be tax-deductible as permitted by law.</p>
+    <p class="copyright">&copy; Sentinel Research &amp; Policy Institute &middot; All rights reserved &middot; EIN: 41-2853508 &middot; Incorporated in Delaware</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

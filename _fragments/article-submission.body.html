@@ -1,0 +1,95 @@
+<style>
+.as-hero{background:#13294b;padding:56px 30px;text-align:center;}
+.as-hero h1{color:#fff;font-size:clamp(34px,4.5vw,58px);font-weight:800;margin-bottom:20px;}
+.as-hero p{color:rgba(255,255,255,.82);font-size:18px;font-weight:300;line-height:1.7;max-width:680px;margin:0 auto 30px;}
+.pubs-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1100px;margin:0 auto;}
+.pub-card{background:#fff;border-top:3px solid #13294b;padding:36px;box-shadow:0 2px 16px rgba(19,41,75,.07);}
+.pub-card:nth-child(2){border-top-color:#1d5ba6;}
+.pub-card h3{font-family:'Montserrat',sans-serif;font-size:20px;font-weight:800;color:#13294b;margin-bottom:6px;}
+.pub-card p.sub{font-size:14px;color:#8d99ae;font-style:italic;margin-bottom:20px;}
+.pub-spec{list-style:none;padding:0;margin:0 0 20px;}
+.pub-spec li{display:flex;justify-content:space-between;gap:16px;font-size:14px;padding:9px 0;border-bottom:1px solid rgba(0,0,0,.06);}
+.pub-spec li:last-child{border-bottom:none;}
+.pub-spec .k{color:#8d99ae;font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap;}
+.pub-spec .v{text-align:right;}
+@media (max-width:700px){.pubs-grid{grid-template-columns:1fr;}}
+.std-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;max-width:1100px;margin:0 auto;}
+.std-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);padding:36px 28px;}
+.std-card h3{font-family:'Montserrat',sans-serif;font-size:16px;font-weight:700;color:#fff;margin-bottom:12px;}
+.std-card p{font-size:14px;color:rgba(255,255,255,.68);line-height:1.65;}
+.std-card strong{color:rgba(255,255,255,.88);}
+@media (max-width:800px){.std-grid{grid-template-columns:1fr;}}
+</style>
+
+<section class="as-hero">
+  <p class="srpi-eyebrow" style="text-align:center;color:#c9a84c;">Publications</p>
+  <h1>Submit Your Research</h1>
+  <p>We welcome original research that advances knowledge in counterintelligence, national security, information defense, and strategic statecraft. All submissions are reviewed by SRPI's editorial team.</p>
+  <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;">
+    <a href="#submission-form" class="btn-gold">Submit Now</a>
+    <a href="#guidelines" class="btn-outline">Submission Guidelines</a>
+  </div>
+</section>
+
+<section id="guidelines" style="background:#f0f2f5;padding:88px 32px;">
+  <p class="srpi-eyebrow" style="text-align:center;color:#1d5ba6;">Where to Submit</p>
+  <h2 class="srpi-section-title" style="text-align:center;">Choose Your Publication</h2>
+  <div class="srpi-rule" style="margin-bottom:52px;"></div>
+  <div class="pubs-grid">
+    <div class="pub-card">
+      <p style="font-family:'Montserrat',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:#8d99ae;">Academic Journal</p>
+      <h3>Sentinel Journal</h3>
+      <p class="sub">Peer-reviewed &middot; Published biannually &middot; DOI assigned</p>
+      <ul class="pub-spec">
+        <li><span class="k">Word Count</span><span class="v">2,000-5,000 words</span></li>
+        <li><span class="k">Citation Style</span><span class="v">Chicago full-note</span></li>
+        <li><span class="k">Review Process</span><span class="v">Double-blind peer review</span></li>
+        <li><span class="k">Review Timeline</span><span class="v">4-8 weeks</span></li>
+        <li><span class="k">Abstract Required</span><span class="v">Yes, 150-250 words</span></li>
+      </ul>
+      <p style="font-size:13px;color:#555;line-height:1.6;">Best for original scholarly research, case studies, and analytical studies requiring full academic apparatus.</p>
+    </div>
+    <div class="pub-card">
+      <p style="font-family:'Montserrat',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:#8d99ae;">Policy Analysis</p>
+      <h3>Sentinel Review</h3>
+      <p class="sub">Editorial review &middot; Rolling submissions &middot; Open access</p>
+      <ul class="pub-spec">
+        <li><span class="k">Word Count</span><span class="v">600-2,000 words</span></li>
+        <li><span class="k">Citation Style</span><span class="v">Chicago author-date or inline links</span></li>
+        <li><span class="k">Review Process</span><span class="v">Editorial review by SRPI staff</span></li>
+        <li><span class="k">Review Timeline</span><span class="v">2-4 weeks</span></li>
+        <li><span class="k">Abstract Required</span><span class="v">No</span></li>
+      </ul>
+      <p style="font-size:13px;color:#555;line-height:1.6;">Best for policy briefs, commentary, research previews, and timely analysis of current developments.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#13294b;padding:88px 32px;">
+  <p class="srpi-eyebrow" style="text-align:center;color:#c9a84c;">Submission Standards</p>
+  <h2 class="srpi-section-title" style="text-align:center;color:#fff;">What We Require of All Submissions</h2>
+  <div class="srpi-rule" style="margin-bottom:44px;"></div>
+  <div class="std-grid">
+    <div class="std-card"><h3>Open-Source Only</h3><p>All submissions must rely exclusively on <strong>publicly available, open-source information</strong>. No classified, restricted, or sensitive government information may be used.</p></div>
+    <div class="std-card"><h3>Conflict of Interest Disclosure</h3><p>All submissions must include SRPI's <strong>standard conflict-of-interest disclosure</strong>. Authors who are current or former government employees must include this disclosure without exception.</p></div>
+    <div class="std-card"><h3>Original Work</h3><p>Submissions must be <strong>original work not previously published</strong>. Plagiarism or fabrication of any kind results in immediate rejection. AI-generated content requires full disclosure.</p></div>
+  </div>
+</section>
+
+<section id="submission-form" style="background:#f0f2f5;padding:60px 32px;text-align:center;">
+  <p class="srpi-eyebrow" style="text-align:center;color:#1d5ba6;">Submit Your Work</p>
+  <h2 class="srpi-section-title" style="text-align:center;">Article Submission Form</h2>
+  <div class="srpi-rule" style="margin-bottom:20px;"></div>
+  <p style="color:#666;font-size:16px;max-width:600px;margin:0 auto 8px;">Submit manuscripts for <strong>Sentinel Journal</strong> (peer-reviewed, biannual) or <strong>Sentinel Review</strong> (rolling submissions).</p>
+  <p style="color:#666;font-size:15px;max-width:600px;margin:0 auto 44px;">Questions? Email <a href="mailto:publishing@sentinelresearch.org">publishing@sentinelresearch.org</a></p>
+  <div style="background:#fff;box-shadow:0 4px 32px rgba(19,41,75,.13);padding:40px;max-width:900px;margin:0 auto;border-top:3px solid #13294b;">
+    <script type="text/javascript" src="https://form.jotform.com/jsform/253565333687063"></script>
+    <p style="margin-top:16px;font-size:13px;color:#8d99ae;">Having trouble loading the form? <a href="https://form.jotform.com/253565333687063" target="_blank" rel="noopener noreferrer">Open it in a new tab &rarr;</a></p>
+  </div>
+</section>
+
+<section style="background:#13294b;padding:44px 30px;text-align:center;">
+  <h2 style="color:#fff;font-size:clamp(22px,2.5vw,34px);font-weight:800;margin-bottom:12px;">Need Assistance?</h2>
+  <p style="color:rgba(255,255,255,.65);font-size:16px;margin-bottom:20px;">If you have questions about the submission process, scope, or citation requirements, we're here to help.</p>
+  <p style="color:#c9a84c;font-size:19px;font-weight:700;"><a href="mailto:publishing@sentinelresearch.org" style="color:#c9a84c;">publishing@sentinelresearch.org</a></p>
+</section>
