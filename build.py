@@ -35,6 +35,9 @@ NAV = [
     ]),
 ]
 
+def _ext_attrs(href):
+    return ' target="_blank" rel="noopener noreferrer"' if href.startswith("http") else ""
+
 def build_nav(current_file):
     items = []
     for label, href, sub in NAV:
@@ -42,10 +45,12 @@ def build_nav(current_file):
         cls = "srpi-nav-item current" if is_current else "srpi-nav-item"
         sub_html = ""
         if sub:
-            lis = "".join(f'<li><a href="{h}">{l}</a></li>' for l, h in sub)
+            lis = "".join(f'<li><a href="{h}"{_ext_attrs(h)}>{l}</a></li>' for l, h in sub)
             sub_html = f'<ul class="srpi-submenu">{lis}</ul>'
-        items.append(f'<li class="{cls}"><a href="{href}">{label}</a>{sub_html}</li>')
+        items.append(f'<li class="{cls}"><a href="{href}"{_ext_attrs(href)}>{label}</a>{sub_html}</li>')
     return "".join(items)
+
+SITE_URL = "https://sentinelresearch.org"
 
 HEAD = """<!DOCTYPE html>
 <html lang="en">
@@ -54,6 +59,22 @@ HEAD = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="{url}">
+<meta name="theme-color" content="#13294b">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:site_name" content="Sentinel Research &amp; Policy Institute">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{site_url}/images/og-default.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{title}">
+<meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="{site_url}/images/og-default.jpg">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -67,7 +88,7 @@ HEAD = """<!DOCTYPE html>
       {nav}
     </ul>
     <div class="srpi-header-actions">
-      <a href="https://givebutter.com/sentinel-research-and-policy-institute" class="srpi-donate-pill">Donate</a>
+      <a href="https://givebutter.com/sentinel-research-and-policy-institute" target="_blank" rel="noopener noreferrer" class="srpi-donate-pill">Donate</a>
       <div class="srpi-social-icons">
         <a href="https://bsky.app/profile/sentinelresearch.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">BSky</a>
         <a href="https://www.linkedin.com/company/sentinelresearchsociety/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
@@ -82,7 +103,7 @@ HEAD = """<!DOCTYPE html>
 FOOTER = """<footer class="srpi-footer">
   <div class="srpi-footer-rule-top"></div>
   <div class="srpi-footer-main">
-    <img src="images/Sentinel-Research-Wordmark-1024x183.png" alt="Sentinel Research & Policy Institute">
+    <img src="images/Sentinel-Research-Wordmark-1024x183.png" alt="Sentinel Research & Policy Institute" loading="lazy">
     <p class="srpi-footer-tagline">To study threats with rigor &middot; To confront them with wisdom &middot; To defend the idea of America</p>
     <ul class="srpi-footer-nav">
       <li><a href="research.html">Research</a></li>
@@ -92,7 +113,7 @@ FOOTER = """<footer class="srpi-footer">
       <li><a href="chapters.html">Chapters</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
-      <li><a href="https://givebutter.com/sentinel-research-and-policy-institute">Donate</a></li>
+      <li><a href="https://givebutter.com/sentinel-research-and-policy-institute" target="_blank" rel="noopener noreferrer">Donate</a></li>
       <li><a href="privacy-policy.html">Privacy Policy</a></li>
     </ul>
     <div class="srpi-footer-social">
@@ -132,6 +153,7 @@ PAGES = [
     ("policy-strategic-recommendations", "policy-strategic-recommendations.html", "#", "Policy & Strategic Recommendations | Sentinel Research & Policy Institute", "SRPI policy memoranda and strategic briefings."),
     ("faq", "faq.html", "faq.html", "FAQ | Sentinel Research & Policy Institute", "Frequently asked questions about SRPI."),
     ("volunteers", "volunteers.html", "volunteers.html", "Volunteer with SRPI | Sentinel Research & Policy Institute", "Join SRPI as a volunteer researcher."),
+    ("404", "404.html", "#", "Page Not Found | Sentinel Research & Policy Institute", "The page you're looking for doesn't exist or may have moved."),
 ]
 
 def main():
@@ -142,7 +164,8 @@ def main():
             continue
         with open(frag_path, "r", encoding="utf-8") as f:
             body = f.read()
-        head = HEAD.format(title=title, desc=desc, nav=build_nav(current))
+        page_url = f"{SITE_URL}/{out_name}" if out_name != "index.html" else f"{SITE_URL}/"
+        head = HEAD.format(title=title, desc=desc, nav=build_nav(current), url=page_url, site_url=SITE_URL)
         full = head + body + FOOTER
         with open(os.path.join(OUT, out_name), "w", encoding="utf-8") as f:
             f.write(full)
