@@ -50,9 +50,12 @@
 .tm-hero p{color:rgba(255,255,255,.82);font-size:18px;font-weight:300;line-height:1.7;max-width:640px;margin:0 auto;}
 .tm-section-header{background:#f0f2f5;border-bottom:1px solid #dde2ea;padding:36px 32px 32px;text-align:center;}
 .tm-section-header p.desc{font-size:15px;color:#666;max-width:620px;margin:0 auto;line-height:1.65;}
-.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1100px;margin:0 auto;padding:64px 32px;}
-.team-card{border:1px solid #dde2ea;overflow:hidden;}
+.team-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:28px;max-width:1100px;margin:0 auto;padding:64px 32px;}
+.team-card{flex:0 0 calc((100% - 56px)/3);min-width:0;border:1px solid #dde2ea;overflow:hidden;}
 .team-card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;}
+.team-portrait-crop{position:relative;aspect-ratio:4/3;overflow:hidden;}
+/* Frame a 380 × 285 head-and-shoulders crop in the 680 × 958 original. */
+.team-portrait-crop img{position:absolute;width:178.95%;max-width:none;aspect-ratio:auto;transform:translate(-14.41%,-44.36%);}
 .team-card .body{padding:24px 24px 20px;}
 .team-card .name{font-family:'Montserrat',sans-serif;font-size:17px;font-weight:800;color:#13294b;margin-bottom:4px;}
 .team-card .title{font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#8d99ae;margin-bottom:16px;}
@@ -62,7 +65,8 @@
 .bio p{margin-bottom:12px;}
 .socials{margin-top:14px;display:flex;gap:12px;}
 .socials a{font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#1d5ba6;text-decoration:none;}
-@media (max-width:800px){.team-grid{grid-template-columns:1fr;}}
+@media (max-width:800px){.team-card{flex-basis:calc((100% - 28px)/2);}}
+@media (max-width:600px){.team-grid{padding:40px 20px;}.team-card{flex-basis:100%;}}
 .boards{background:#f0f2f5;padding:72px 32px;border-top:1px solid #dde2ea;}
 .boards-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1100px;margin:0 auto;}
 .board-panel{background:#fff;border-top:3px solid #13294b;padding:32px 28px;box-shadow:0 2px 12px rgba(19,41,75,.06);}
@@ -88,38 +92,33 @@
 </section>
 
 <div class="team-grid">
-  <div class="team-card"><img src="images/IMG_6047.jpeg" alt="Dr. Shane McNeil" loading="lazy"><div class="body"><p class="name">Dr. Shane McNeil</p><p class="title">President &amp; Chairman of the Board</p><button class="bio-toggle" onclick="srpiToggle('bio-mcneil',this,{open:'Biography',closed:'Close'})">Biography</button><div class="bio" id="bio-mcneil">
+  <div class="team-card"><img src="images/IMG_6047.jpeg" alt="Dr. Shane McNeil" loading="lazy"><div class="body"><p class="name">Dr. Shane McNeil</p><p class="title">President &amp; Chairman of the Board</p><button class="bio-toggle" onclick="srpiToggle('bio-mcneil',this,{open:'Close',closed:'Biography'})">Biography</button><div class="bio" id="bio-mcneil">
     <p>Dr. Shane McNeil is a national security scholar and practitioner specializing in strategy, counterintelligence, and the philosophical foundations of American statecraft. He completed his Doctor of Statecraft and National Security at the Institute of World Politics in February 2026.</p>
     <p>At SRPI, Dr. McNeil leads strategic research initiatives, mentors researchers, hosts the <em>Common Ground</em> podcast, and serves as Editor-in-Chief of the <em>Sentinel Journal</em>.</p>
     <p>He previously served in senior counterintelligence and policy roles within the defense and intelligence community, including as Counterintelligence Policy Advisor on the Joint Staff.</p>
     <div class="socials"><a href="https://www.linkedin.com/in/shaneamcneil/" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a><a href="https://bsky.app/profile/natsecnerd.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky &rarr;</a></div>
   </div></div></div>
 
-  <div class="team-card"><img src="images/IMG_4995.jpeg" alt="Logan Boatfield" loading="lazy"><div class="body"><p class="name">Logan Boatfield</p><p class="title">Vice President &amp; Director of Institutional Strategy</p><button class="bio-toggle" onclick="srpiToggle('bio-boatfield',this,{open:'Biography',closed:'Close'})">Biography</button><div class="bio" id="bio-boatfield">
+  <div class="team-card"><img src="images/IMG_4995.jpeg" alt="Logan Boatfield" loading="lazy"><div class="body"><p class="name">Logan Boatfield</p><p class="title">Vice President &amp; Director of Institutional Strategy</p><button class="bio-toggle" onclick="srpiToggle('bio-boatfield',this,{open:'Close',closed:'Biography'})">Biography</button><div class="bio" id="bio-boatfield">
     <p>Logan Boatfield serves as Vice President and Vice Chairman of the Board. As Director of Institutional Strategy, he leads SRPI's organizational development, partnership strategy, and long-term institutional planning.</p>
   </div></div></div>
 
-  <div class="team-card"><img src="images/Andrew-Rolander-picture2.jpg" alt="Andrew Rolander" loading="lazy"><div class="body"><p class="name">Andrew Rolander</p><p class="title">Director of Applied Research</p><button class="bio-toggle" onclick="srpiToggle('bio-rolander',this,{open:'Biography',closed:'Close'})">Biography</button><div class="bio" id="bio-rolander">
-    <p>Andrew Rolander is an expert in irregular warfare and strategic competition. As Director of Applied Research, he leads SRPI's research projects and external scholarship efforts.</p>
+  <div class="team-card"><div class="team-portrait-crop"><img src="images/Andrew-Rolander-picture2.jpg" alt="Andrew Rolander" loading="lazy"></div><div class="body"><p class="name">Andrew Rolander</p><p class="title">Director of Strategic Counsel</p><button class="bio-toggle" onclick="srpiToggle('bio-rolander',this,{open:'Close',closed:'Biography'})">Biography</button><div class="bio" id="bio-rolander">
+    <p>Andrew Rolander is an expert in irregular warfare and strategic competition. At SRPI, he leads research projects and external scholarship efforts.</p>
     <p>His published work spans irregular warfare at sea, Arctic strategy, Marine Corps force design, and undersea infrastructure security, appearing in Small Wars Journal, The Strategist (ASPI), and Modern War Institute at West Point.</p>
     <div class="socials"><a href="https://www.linkedin.com/in/andrew-r-22913443/" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a></div>
   </div></div></div>
 
-  <div class="team-card"><img src="images/Carla-IWP-photo-scaled.jpg" alt="Carla Renner" loading="lazy"><div class="body"><p class="name">Carla Renner</p><p class="title">Corporate Secretary &amp; Director of Strategic Initiatives</p><button class="bio-toggle" onclick="srpiToggle('bio-renner',this,{open:'Biography',closed:'Close'})">Biography</button><div class="bio" id="bio-renner">
+  <div class="team-card"><img src="images/Carla-IWP-photo-scaled.jpg" alt="Carla Renner" loading="lazy"><div class="body"><p class="name">Carla Renner</p><p class="title">Corporate Secretary &amp; Director of Strategic Initiatives</p><button class="bio-toggle" onclick="srpiToggle('bio-renner',this,{open:'Close',closed:'Biography'})">Biography</button><div class="bio" id="bio-renner">
     <p>Carla Renner is an M.A. candidate at The Institute of World Politics in Strategic Intelligence Studies, with over eight years of experience in international healthcare and global network management.</p>
     <p>As Director of Strategic Initiatives, she leads SRPI's operational structure and governance documentation, and serves as GSRA on the Targeting Minds OSINT database project.</p>
     <div class="socials"><a href="https://www.linkedin.com/in/carlarenner/" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a></div>
   </div></div></div>
 
-  <div class="team-card"><img src="images/signal-2025-10-16-152519-1.jpeg" alt="Kyle D. Johnson" loading="lazy"><div class="body"><p class="name">Kyle D. Johnson</p><p class="title">Director of Strategic Policy &amp; Government Engagement</p><button class="bio-toggle" onclick="srpiToggle('bio-johnson',this,{open:'Biography',closed:'Close'})">Biography</button><div class="bio" id="bio-johnson">
+  <div class="team-card"><img src="images/signal-2025-10-16-152519-1.jpeg" alt="Kyle D. Johnson" loading="lazy"><div class="body"><p class="name">Kyle D. Johnson</p><p class="title">Director of Strategic Policy &amp; Government Engagement</p><button class="bio-toggle" onclick="srpiToggle('bio-johnson',this,{open:'Close',closed:'Biography'})">Biography</button><div class="bio" id="bio-johnson">
     <p>Kyle D. Johnson is a U.S. Army veteran and senior government leader with more than 20 years of public service, including chief of staff roles for elected officials at the local, state, and national levels.</p>
     <p>He currently serves as chief of staff at a federal agency while pursuing a Doctorate in Statecraft and National Security at IWP.</p>
     <div class="socials"><a href="https://www.linkedin.com/in/kyle-david-johnson/" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a></div>
-  </div></div></div>
-
-  <div class="team-card"><img src="images/IMG_6295-1.jpeg" alt="Melissa Juarbe-Pratt" loading="lazy"><div class="body"><p class="name">Melissa "Missy" Juarbe-Pratt</p><p class="title">Corporate Treasurer &amp; Director of Academic Outreach &amp; Intern Development</p><button class="bio-toggle" onclick="srpiToggle('bio-pratt',this,{open:'Biography',closed:'Close'})">Biography</button><div class="bio" id="bio-pratt">
-    <p>Melissa "Missy" Juarbe-Pratt oversees SRPI's volunteer and ambassador programs, managing the pipeline from intern cohorts to formal Ambassador designation and university outreach.</p>
-    <div class="socials"><a href="https://www.linkedin.com/in/melissa-juarbe-pratt/" target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a></div>
   </div></div></div>
 </div>
 
